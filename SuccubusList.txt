@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1796233903704,
+  "revision": 1796395556065,
   "players": [
     {
       "displayName": "Cheese ≻v≺",
@@ -150,6 +150,11 @@
     {
       "displayName": "懒懒大猫猫",
       "badge": 1,
+      "expiresAt": 0
+    },
+    {
+      "displayName": "月夜office",
+      "badge": 6,
       "expiresAt": 0
     }
   ]
