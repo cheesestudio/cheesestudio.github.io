@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1796395556065,
+  "revision": 1796743654400,
   "players": [
     {
       "displayName": "Cheese ≻v≺",
@@ -156,6 +156,11 @@
       "displayName": "月夜office",
       "badge": 6,
       "expiresAt": 0
+    },
+    {
+      "displayName": "ice creamlin",
+      "badge": 11,
+      "expiresAt": 1799335653
     }
   ]
 }
