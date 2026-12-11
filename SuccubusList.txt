@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1796743654400,
+  "revision": 1796976014143,
   "players": [
     {
       "displayName": "Cheese ≻v≺",
@@ -105,7 +105,7 @@
     {
       "displayName": "是阿笙噢OvO",
       "badge": 12,
-      "expiresAt": 1792943999
+      "expiresAt": 1799568008
     },
     {
       "displayName": "艾拉小贝贝",
