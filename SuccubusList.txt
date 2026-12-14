@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1797084425777,
+  "revision": 1797237296347,
   "players": [
     {
       "displayName": "Cheese ≻v≺",
@@ -45,7 +45,7 @@
     {
       "displayName": "有咲Arisa",
       "badge": 12,
-      "expiresAt": 1791619208
+      "expiresAt": 1799855999
     },
     {
       "displayName": "阿雷斯特",
