@@ -53,8 +53,8 @@
       "expiresAt": 0
     },
     {
-      "displayName": "11",
-      "badge": 1,
+      "displayName": "柒_17",
+      "badge": 11,
       "expiresAt": 0
     },
     {
