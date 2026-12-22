@@ -19,12 +19,12 @@
     },
     {
       "displayName": "艾拉贝尔ElaBlade",
-      "badge": 13,
+      "badge": 12,
       "expiresAt": 0
     },
     {
       "displayName": "艾拉小贝贝",
-      "badge": 13,
+      "badge": 12,
       "expiresAt": 0
     },
     {
