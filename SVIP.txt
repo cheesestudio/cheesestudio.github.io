@@ -49,12 +49,12 @@
     },
     {
       "displayName": "麻了薯饼",
-      "badge": 13,
+      "badge": 12,
       "expiresAt": 0
     },
     {
       "displayName": "柒_17",
-      "badge": 13,
+      "badge": 12,
       "expiresAt": 0
     },
     {
