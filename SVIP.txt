@@ -58,8 +58,8 @@
       "expiresAt": 0
     },
     {
-      "displayName": "12",
-      "badge": 1,
+      "displayName": "Jcask",
+      "badge": 12,
       "expiresAt": 1791817791
     },
     {
